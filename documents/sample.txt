@@ -1,0 +1,7 @@
+FastAPI is a modern Python framework.
+
+LangChain helps developers build AI applications.
+
+RAG stands for Retrieval Augmented Generation.
+
+Groq provides fast inference for LLMs.
