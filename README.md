@@ -108,4 +108,4 @@ uvicorn app.main:app --reload
 
 ## Author
 
-Harpreet Singh
+Prabhnoor Singh
